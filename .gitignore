@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+bot.db
+bot.db-*
+bot.log
+.pytest_cache/
